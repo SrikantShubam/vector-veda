@@ -234,12 +234,23 @@
   }
 }
 
-/* one review sits still instead of scrolling */
-.single {
-  width: 100%;
-  max-width: 640px;
+/* up to three reviews sit still, side by side */
+.still {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.single article {
+.still li {
+  display: flex;
+}
+.still article {
+  display: flex;
   width: 100%;
-  max-width: none;
+}
+.still article > div {
+  grid-template-rows: 1fr auto;
+  width: 100%;
 }

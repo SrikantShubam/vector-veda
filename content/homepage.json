@@ -79,7 +79,7 @@
         "id": "fenor",
         "name": "FENOR",
         "category": "National Federation of Gold Factories, Mauritania",
-        "image": "/assets/framerusercontent.com/images/mzud3Bq5c0T8UHpEp1a4gYqcnw__q_bfe7313b.jpg",
+        "image": "/work/fenor.webp",
         "resultHeading": "Website in Arabic and English",
         "resultText": "FENOR represents gold mining companies in Mauritania. We built its website in Arabic and English, with pages for its members, news, policies and investors.",
         "linkLabel": "Visit fenor.org",
@@ -97,7 +97,7 @@
         "id": "studio-presence-case",
         "name": "Studio Presence",
         "category": "Our own product",
-        "image": "/assets/framerusercontent.com/images/IoKI16RS2I9CoowJVD54UyHfHvU__q_bfe7313b.jpg",
+        "image": "/work/studio-presence.webp",
         "resultHeading": "Websites for interior design studios",
         "resultText": "Websites and one enquiry list for interior design studios in India. We build the website, host it and keep it updated.",
         "linkLabel": "Visit studiopresence.in",
@@ -223,10 +223,22 @@
     "description": "",
     "items": [
       {
+        "quote": "Fenor.org needed a serious multilingual web presence for a national gold-sector federation. Vector Veda helped structure the site around mining-sector credibility, member representation, ESG policy, news, and investor information.",
+        "name": "Sidi Mohammed Kaem",
+        "role": "FENOR",
+        "image": "/reviews/avatar-sidi-mohammed-kaem.svg"
+      },
+      {
         "quote": "For Vestige Gold, the work was not just design polish. Vector Veda shaped the product narrative, clarified the premium positioning, and made the offer easier for serious customers to understand.",
         "name": "Aditya Raj Kothari",
         "role": "Vestige Gold",
         "image": "/reviews/aditya-raj-kothari.webp"
+      },
+      {
+        "quote": "Vector Veda helped us turn a complex fintech product into a clearer website experience. The messaging, page structure, and conversion flow finally explained what Maestro Fintech does without making users work for it.",
+        "name": "Bhupesh Chaudhary",
+        "role": "Maestro",
+        "image": "/reviews/avatar-bhupesh-chaudhary.svg"
       }
     ]
   }
