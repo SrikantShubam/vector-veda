@@ -104,10 +104,16 @@ export default function ReviewsSection({ section = DEFAULT_SECTION }) {
             <h2 className={styles.headingTitle}>
               <span>{data.title}</span>
             </h2>
-            <p className={styles.headingDescription}>{data.description}</p>
+            {data.description ? <p className={styles.headingDescription}>{data.description}</p> : null}
           </div>
         </div>
 
+        {reviews.length === 1 ? (
+          <div className={styles.single}>
+            <ReviewCard item={reviews[0]} />
+          </div>
+        ) : (
+          <>
         <div className={`${styles.cardsWrap} ${styles.desktopCarousel}`}>
           <TickerRow items={reviews} />
           <TickerRow items={secondRow} reverse />
@@ -137,6 +143,8 @@ export default function ReviewsSection({ section = DEFAULT_SECTION }) {
             ))}
           </div>
         </div>
+          </>
+        )}
       </div>
     </section>
   );
