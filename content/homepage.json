@@ -86,12 +86,12 @@
         "linkHref": "https://www.fenor.org/"
       },
       {
-        "id": "saraswati-vandana",
-        "name": "Saraswati Vandana",
-        "category": "Our own app",
-        "image": "/assets/framerusercontent.com/images/XZsZu35pkqEdyenebhyMXcEtY__q_bfe7313b.png",
-        "resultHeading": "Daily prayer app",
-        "resultText": "A daily prayer app we designed, built and run, in two languages, with streaks and reminders."
+        "id": "orbit-society",
+        "name": "Orbit Society",
+        "category": "Streetwear shop on Shopify",
+        "image": "/work/orbit-society.webp",
+        "resultHeading": "Online shop",
+        "resultText": "We designed and built the online shop for this streetwear brand. It has not launched yet."
       },
       {
         "id": "studio-presence-case",
@@ -110,11 +110,18 @@
         "image": "/work/maestrro.webp",
         "resultHeading": "Finance academy website",
         "resultText": "We designed and built an earlier version of this finance academy's website."
+      },
+      {
+        "id": "saraswati-vandana",
+        "name": "Saraswati Vandana",
+        "category": "Our own app",
+        "image": "/assets/framerusercontent.com/images/XZsZu35pkqEdyenebhyMXcEtY__q_bfe7313b.png",
+        "resultHeading": "Daily prayer app",
+        "resultText": "A daily prayer app we designed, built and run, in two languages, with streaks and reminders."
       }
     ],
     "inProgressLabel": "In progress",
     "inProgress": [
-      "Orbit Society, online shop on Shopify",
       "Virasa",
       "MMDAI, company website"
     ]
