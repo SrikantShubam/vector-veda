@@ -11,16 +11,16 @@ import {
   FaUser
 } from "react-icons/fa6";
 
-const chips = ["Architecture", "Validation", "Delivery"];
+const chips = ["Read", "Check", "Use"];
 const messages = [
-  { role: "user", text: "Routing lead to sales..." },
-  { role: "assistant", text: "Response SLA improved by 42%." }
+  { role: "user", text: "Read this document..." },
+  { role: "assistant", text: "Marked for you to check." }
 ];
 
 export default function CardChatbot({ content }) {
-  const title = content?.title || "Custom AI Systems & Document Intelligence";
+  const title = content?.title || "AI Tools for Documents";
   const description =
-    content?.description || "Multi-tier AI systems from first principles with a focus on accuracy, cost, and explainability.";
+    content?.description || "AI tools that read documents and show their work, so a person can check it.";
 
   return (
     <CardShell

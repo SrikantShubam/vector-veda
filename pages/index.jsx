@@ -4,17 +4,16 @@ import ContactSection from "../components/ContactSection";
 import FaqSection from "../components/FaqSection";
 import FooterSection from "../components/FooterSection";
 import Hero from "../components/Hero";
-import MetrixSection from "../components/MetrixSection";
 import Navbar from "../components/Navbar";
 import ProcessSection from "../components/ProcessSection";
-import ReviewsSection from "../components/ReviewsSection";
 import ServicesSection from "../components/ServicesSection";
+import StudioPresenceSection from "../components/StudioPresenceSection";
 import { getSiteContent } from "../lib/siteContent";
 import styles from "../styles/HomePhase4.module.css";
 
-const SITE_TITLE = "Vector Veda | AI Product Design & Engineering";
+const SITE_TITLE = "Vector Veda | Websites, apps and AI tools, Bengaluru";
 const SITE_DESCRIPTION =
-  "Vector Veda designs sharp product experiences and builds practical AI systems for fintech, web, mobile, and automation teams.";
+  "A small Bengaluru team building websites, apps and AI tools. Makers of Studio Presence, websites for interior design studios in India.";
 const DEFAULT_SITE_URL = "https://vectorveda.online";
 
 export default function MirrorRoutePage({ navigation, footer, homepage, siteUrl }) {
@@ -29,15 +28,10 @@ export default function MirrorRoutePage({ navigation, footer, homepage, siteUrl 
     description: SITE_DESCRIPTION,
     email: "vector.veda.dev@gmail.com",
     telephone: "+916202130675",
+    address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressCountry: "IN" },
     areaServed: "Global",
-    knowsAbout: [
-      "AI automation",
-      "AI product design",
-      "Fintech website design",
-      "Flutter app development",
-      "Mining federation website strategy",
-      "Document intelligence workflows"
-    ]
+    brand: { "@type": "Brand", name: "Studio Presence", url: "https://studiopresence.in/" },
+    knowsAbout: ["Website design and development", "Flutter app development", "AI tools for documents"]
   };
   const websiteJsonLd = {
     "@context": "https://schema.org",
@@ -86,11 +80,10 @@ export default function MirrorRoutePage({ navigation, footer, homepage, siteUrl 
       </Head>
       <Navbar navigation={navigation} />
       <Hero hero={homepage.hero} />
+      <StudioPresenceSection section={homepage.studioPresence} />
       <ServicesSection section={homepage.services} />
       <CaseStudiesSection section={homepage.caseStudies} />
       <ProcessSection section={homepage.process} />
-      <MetrixSection section={homepage.metrics} />
-      <ReviewsSection section={homepage.reviews} />
       <FaqSection section={homepage.faq} />
       <ContactSection section={homepage.contact} />
       <FooterSection

@@ -8,9 +8,9 @@ import styles from "./ContactSection.module.css";
 const CONTACT_INFO = [
   {
     id: "office",
-    label: "Office:",
-    value: "100 Georgi S. Rakovski Street, Sofia, Bulgaria",
-    href: "https://maps.google.com/?q=100+Georgi+S.+Rakovski+Street,+Sofia"
+    label: "Office",
+    value: "Bengaluru, India",
+    href: "https://maps.google.com/?q=Bengaluru%2C%20India"
   },
   {
     id: "email",
@@ -21,8 +21,8 @@ const CONTACT_INFO = [
   {
     id: "phone",
     label: "Call Us",
-    value: "6202130675",
-    href: "tel:6202130675"
+    value: "+91 62021 30675",
+    href: "tel:+916202130675"
   }
 ];
 

@@ -1,71 +1,71 @@
 {
   "hero": {
-    "statusText": "Available for Work",
-    "titleLine1": "Beautiful Products.",
-    "titleLine2": "Engineered Intelligence.",
-    "subtitle": "We design exceptional user experiences and build custom AI systems that solve real problems.",
+    "statusText": "Taking new projects",
+    "titleLine1": "We build websites,",
+    "titleLine2": "apps and AI tools.",
+    "subtitle": "A small team in Bengaluru. We also run Studio Presence, websites for interior design studios.",
     "primaryCtaLabel": "View Our Work",
     "primaryCtaHref": "#case-studies",
     "secondaryCtaLabel": "Get in touch",
     "secondaryCtaHref": "#contact",
     "featuredImpacts": [
       {
-        "title": "AI-Powered Document Analysis",
-        "metric": "95% Extraction Accuracy"
+        "title": "FENOR",
+        "metric": "Website in Arabic and English"
       },
       {
-        "title": "Protein Variant Intelligence",
-        "metric": "75% Expert Alignment"
+        "title": "Saraswati Vandana",
+        "metric": "Our own prayer app"
       },
       {
-        "title": "Mobile App with Voice Interface",
-        "metric": "40K+ Daily Active Users"
+        "title": "Studio Presence",
+        "metric": "Our own product"
       },
       {
-        "title": "Corporate Website Redesign",
-        "metric": "3.2X Lead Generation"
+        "title": "Maestro FinPlan Academy",
+        "metric": "Finance academy website"
       }
     ]
   },
   "services": {
     "label": "Services",
     "title": "What We Build",
-    "description": "We design thoughtful interfaces and engineer custom AI systems. Every product combines design discipline with technical depth.",
+    "description": "Websites, apps and AI tools, designed and built by the same small team.",
     "cards": [
       {
-        "title": "Custom AI Systems & Document Intelligence",
-        "description": "Multi-tier AI systems from first principles with a focus on accuracy, cost, and explainability.",
+        "title": "AI Tools for Documents",
+        "description": "AI tools that read documents and show their work, so a person can check it.",
         "bullets": [
-          "Multi-Tier LLM Architecture",
-          "Vision + Text Processing",
-          "Cost & Latency Optimization"
+          "Reads documents",
+          "Shows its work",
+          "A person checks it"
         ]
       },
       {
         "title": "Scientific & Domain-Specific Product Design",
-        "description": "Interfaces for complex domains that stay powerful while becoming usable and teachable.",
+        "description": "Screens for complex subjects that are easier to learn and use.",
         "bullets": [
-          "Expert Feedback Loops",
-          "Data Visualization & Analytics",
-          "Accessible Complex UX"
+          "Expert feedback",
+          "Clear charts and data",
+          "Easy to learn"
         ]
       },
       {
         "title": "Mobile Product Development",
-        "description": "Production-grade Flutter applications with reliability, localization, and monetization built in.",
+        "description": "Flutter apps made for daily use, in more than one language when needed.",
         "bullets": [
-          "Flutter Architecture",
-          "Monetization Strategy",
-          "Platform Excellence"
+          "Built with Flutter",
+          "Two languages",
+          "Streaks and reminders"
         ]
       },
       {
-        "title": "Web Product Strategy & Conversion",
-        "description": "Conversion-focused websites with measurable outcomes from copy to funnel analytics.",
+        "title": "Websites",
+        "description": "Websites with clear pages and plain words, so people can understand you and get in touch.",
         "bullets": [
-          "Conversion Optimization",
-          "A/B Testing & Analytics",
-          "Technical Performance"
+          "Clear pages",
+          "Plain words",
+          "An easy way to contact you"
         ]
       }
     ]
@@ -73,175 +73,109 @@
   "caseStudies": {
     "label": "Work",
     "title": "Case Studies",
-    "description": "Selected work across fintech, founder-led commerce, nonprofit web, mobile products, and AI workflow systems.",
+    "description": "Work for clients, and our own products.",
     "items": [
       {
-        "id": "maestro-fintech",
-        "name": "Maestro Fintech",
-        "category": "Fintech Product Experience",
-        "image": "/assets/framerusercontent.com/images/yWX77fYaIr30iQO82qMbPCXrSA__q_bfe7313b.jpg",
-        "resultHeading": "Sharper Finance UX",
-        "resultText": "Worked with Bhupesh Chaudhary on Maestro Fintech to make the product story clearer for a finance audience: cleaner page structure, stronger trust signals, and user journeys that move visitors from context to action without confusion."
-      },
-      {
-        "id": "vestige-gold",
-        "name": "Vestige Gold",
-        "category": "Founder-Led Wealth Product",
-        "image": "/assets/framerusercontent.com/images/IoKI16RS2I9CoowJVD54UyHfHvU__q_bfe7313b.jpg",
-        "resultHeading": "Product Narrative & Interface",
-        "resultText": "Partnered with Aditya Raj Kothari on Vestige Gold to shape a premium digital presence around the offer, explain the value proposition in plain language, and turn early-stage product thinking into a page users can actually evaluate."
-      },
-      {
         "id": "fenor",
-        "name": "Fenor.org",
-        "category": "Mining Federation Website & Content System",
+        "name": "FENOR",
+        "category": "National Federation of Gold Factories, Mauritania",
         "image": "/assets/framerusercontent.com/images/mzud3Bq5c0T8UHpEp1a4gYqcnw__q_bfe7313b.jpg",
-        "resultHeading": "Multilingual Federation Website",
-        "resultText": "Worked with Sidi Mohammed Kaem on Fenor.org, the National Federation of Gold Factories in Mauritania, to clarify a multilingual site around sector organization, member representation, ESG commitments, mining news, and investor-facing information."
+        "resultHeading": "Website in Arabic and English",
+        "resultText": "FENOR represents gold mining companies in Mauritania. We built its website in Arabic and English, with pages for its members, news, policies and investors.",
+        "linkLabel": "Visit fenor.org",
+        "linkHref": "https://www.fenor.org/"
       },
       {
-        "id": "saraswati-daily-vow",
-        "name": "Saraswati Daily Vow",
-        "category": "Flutter Mobile App",
+        "id": "saraswati-vandana",
+        "name": "Saraswati Vandana",
+        "category": "Our own app",
         "image": "/assets/framerusercontent.com/images/XZsZu35pkqEdyenebhyMXcEtY__q_bfe7313b.png",
-        "resultHeading": "Production Mobile Build",
-        "resultText": "Built and maintained a devotional mobile app with bilingual content, streak behavior, notifications, and monetization details handled carefully enough for real daily use rather than a demo-only launch."
+        "resultHeading": "Daily prayer app",
+        "resultText": "A daily prayer app we designed, built and run, in two languages, with streaks and reminders."
       },
       {
-        "id": "document-intelligence",
-        "name": "Document Intelligence Workflow",
-        "category": "AI Automation System",
-        "image": "/assets/framerusercontent.com/images/mzud3Bq5c0T8UHpEp1a4gYqcnw__q_bfe7313b.jpg",
-        "resultHeading": "Practical AI, Not Theatre",
-        "resultText": "Designed a document analysis workflow around reviewability, extraction quality, and operator control, so AI output could support real decisions instead of producing a black-box summary nobody trusted."
+        "id": "studio-presence-case",
+        "name": "Studio Presence",
+        "category": "Our own product",
+        "image": "/assets/framerusercontent.com/images/IoKI16RS2I9CoowJVD54UyHfHvU__q_bfe7313b.jpg",
+        "resultHeading": "Websites for interior design studios",
+        "resultText": "Websites and one enquiry list for interior design studios in India. We build the website, host it and keep it updated.",
+        "linkLabel": "Visit studiopresence.in",
+        "linkHref": "https://studiopresence.in/"
+      },
+      {
+        "id": "maestro-finplan",
+        "name": "Maestro FinPlan Academy",
+        "category": "Earlier client work",
+        "image": "/assets/framerusercontent.com/images/yWX77fYaIr30iQO82qMbPCXrSA__q_bfe7313b.jpg",
+        "resultHeading": "Finance academy website",
+        "resultText": "We designed and built an earlier version of this finance academy's website."
       }
+    ],
+    "inProgressLabel": "In progress",
+    "inProgress": [
+      "Orbit Society, online shop on Shopify",
+      "Virasa",
+      "MMDAI, company website"
     ]
   },
   "process": {
     "label": "Process",
-    "title": "Our Approach",
-    "description": "We have built complex products in AI, mobile, scientific computing, and web. Here is how we execute.",
+    "title": "How we work",
+    "description": "How a project goes, from the first talk to launch.",
     "ctaLabel": "View Our Work",
     "ctaHref": "#case-studies",
     "steps": [
       {
         "number": "//01",
-        "title": "Discovery & Analysis",
-        "description": "We audit constraints and define measurable outcomes before writing production code."
+        "title": "Understand",
+        "description": "We learn what you need and agree what the work should do."
       },
       {
         "number": "//02.",
-        "title": "Design & Architecture",
-        "description": "We prototype rigorously and validate technical tradeoffs early, including model, infra, and UX choices."
+        "title": "Design",
+        "description": "We show you a design and check the technical choices early."
       },
       {
         "number": "//03.",
-        "title": "Build with Focus",
-        "description": "We build in vertical slices with quality checks, observability, and practical reliability from day one."
+        "title": "Build",
+        "description": "We build it in parts and check each part."
       },
       {
         "number": "//04.",
-        "title": "Launch & Iterate",
-        "description": "We ship, measure outcomes, and iterate based on user behavior, analytics, and business metrics."
-      }
-    ]
-  },
-  "metrics": {
-    "label": "Expertise",
-    "title": "Why Companies Choose Us",
-    "description": "Technical founder execution with measurable outcomes across AI, mobile, and web products.",
-    "items": [
-      {
-        "value": "95",
-        "suffix": "%+",
-        "label": "Accuracy Systems",
-        "description": "Designed for explainability and validation, not black-box outputs."
-      },
-      {
-        "value": "200",
-        "suffix": "K+",
-        "label": "Combined Users",
-        "description": "Products shipped and scaled across consumer and specialist workflows."
-      },
-      {
-        "value": "5",
-        "suffix": "+",
-        "label": "Live Products",
-        "description": "Deployed systems with clear operational and business outcomes."
-      },
-      {
-        "value": "4",
-        "suffix": ".3",
-        "label": "Mobile Rating",
-        "description": "Consistent quality and reliability in production user environments."
-      }
-    ]
-  },
-  "reviews": {
-    "label": "Reviews",
-    "title": "What Clients Needed From the Work",
-    "description": "Project feedback from fintech, mining federation, mobile, and AI automation work by Vector Veda.",
-    "items": [
-      {
-        "quote": "Vector Veda helped us turn a complex fintech product into a clearer website experience. The messaging, page structure, and conversion flow finally explained what Maestro Fintech does without making users work for it.",
-        "name": "Bhupesh Chaudhary",
-        "role": "Fintech website strategy and product UX",
-        "image": "/reviews/avatar-bhupesh-chaudhary.svg"
-      },
-      {
-        "quote": "For Vestige Gold, the work was not just design polish. Vector Veda shaped the product narrative, clarified the premium positioning, and made the offer easier for serious customers to understand.",
-        "name": "Aditya Raj Kothari",
-        "role": "Vestige Gold founder-led digital product",
-        "image": "/reviews/avatar-aditya-raj-kothari.svg"
-      },
-      {
-        "quote": "Fenor.org needed a serious multilingual web presence for a national gold-sector federation. Vector Veda helped structure the site around mining-sector credibility, member representation, ESG policy, news, and investor information.",
-        "name": "Sidi Mohammed Kaem",
-        "role": "Fenor.org mining federation website",
-        "image": "/reviews/avatar-sidi-mohammed-kaem.svg"
-      },
-      {
-        "quote": "Our private Flutter app needed more than a pretty shell. Vector Veda treated content, streaks, notifications, localization, and monetization as product systems that had to work in the real world, not features bolted on for a demo.",
-        "name": "Private app founder",
-        "role": "Flutter mobile product work",
-        "image": "/reviews/avatar-private-app-founder.svg"
-      },
-      {
-        "quote": "We needed AI for document work without handing control to a black-box chatbot. Vector Veda designed a workflow with reviewable outputs, clear operator control, and practical document intelligence our team could trust day to day.",
-        "name": "Private operations team",
-        "role": "AI document workflow",
-        "image": "/reviews/avatar-private-ai-team.svg"
+        "title": "Launch",
+        "description": "We launch it, then make changes based on how people use it."
       }
     ]
   },
   "faq": {
     "label": "Questions",
     "title": "Frequently Asked Questions",
-    "description": "Clear answers to common client questions about execution, scope, and support.",
+    "description": "Common questions about how we work, what is included and support.",
     "items": [
       {
-        "question": "How do you approach a new project?",
-        "answer": "We start with discovery and measurable goals, then prototype and validate before full implementation."
+        "question": "How do you start a new project?",
+        "answer": "We first learn what you need and agree the goals. Then we show an early version before the full build."
       },
       {
-        "question": "What is your experience with AI systems in production?",
-        "answer": "We build multi-tier systems with guardrails, validation layers, fallback paths, and practical observability."
+        "question": "Do you build AI tools?",
+        "answer": "Yes. We add checks, so a person can review the results, and plan for what happens when something fails."
       },
       {
         "question": "Do you provide support after launch?",
-        "answer": "Yes. We monitor results, iterate based on real usage, and optimize continuously after launch."
+        "answer": "Yes. What is covered, and for how long, is written in your proposal."
       },
       {
-        "question": "How do you handle ambitious scope?",
-        "answer": "We phase delivery deliberately: MVP first, then expansion, with explicit tradeoffs and milestones."
+        "question": "What if the project is large?",
+        "answer": "We build it in stages. A small first version comes first, and we agree what comes next."
       },
       {
         "question": "What if the project needs a bigger team?",
-        "answer": "We can lead delivery directly or integrate with your existing team and specialists as needed."
+        "answer": "We can lead the work, or work with your team and other specialists."
       },
       {
         "question": "How do you price projects?",
-        "answer": "Pricing depends on scope and complexity. We use clear milestones and transparent execution plans."
+        "answer": "The price depends on the size of the work. We agree the steps with you."
       }
     ]
   },
@@ -266,9 +200,21 @@
       {
         "id": "phone",
         "label": "Call Us",
-        "value": "6202130675",
-        "href": "tel:6202130675"
+        "value": "+91 62021 30675",
+        "href": "tel:+916202130675"
       }
     ]
+  },
+  "studioPresence": {
+    "label": "Our product",
+    "title": "Studio Presence, our own product",
+    "description": "Websites and one enquiry list for interior design studios in India. We build the website, host it and keep it updated.",
+    "points": [
+      "Website enquiries land in one list. Add calls, WhatsApp chats and walk-ins yourself.",
+      "Your domain, photos and words stay yours.",
+      "Free 7-day trial, with no automatic charge."
+    ],
+    "ctaLabel": "Visit Studio Presence",
+    "ctaHref": "https://studiopresence.in/"
   }
 }

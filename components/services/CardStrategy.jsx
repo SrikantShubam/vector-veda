@@ -1,32 +1,16 @@
+import { FaEnvelope, FaFileLines, FaPenNib } from "react-icons/fa6";
 import styles from "../ServicesSection.module.css";
 import CardShell from "./CardShell";
 import { StrategyIcon } from "./icons";
 
-const growth = [
-  { month: "Jan", value: "+10%" },
-  { month: "Feb", value: "+18%" },
-  { month: "Mar", value: "+28%" },
-  { month: "Apr", value: "+25%" },
-  { month: "May", value: "+33%" }
-];
-
-const growthWithLevels = (() => {
-  const percents = growth.map((item) => Number(item.value.replace(/[^\d.]/g, "")) || 0);
-  const maxPercent = Math.max(...percents, 1);
-  return growth.map((item, index) => {
-    const percent = Number(item.value.replace(/[^\d.]/g, "")) || 0;
-    return {
-      ...item,
-      level: (percent / maxPercent) * 100,
-      delay: index * 0.03
-    };
-  });
-})();
+const points = ["Clear pages","Plain words","An easy way to contact you"];
+const icons = [FaFileLines, FaPenNib, FaEnvelope];
 
 export default function CardStrategy({ content }) {
-  const title = content?.title || "Web Product Strategy & Conversion";
+  const title = content?.title || "Websites";
   const description =
-    content?.description || "Conversion-focused websites with measurable outcomes from copy to funnel analytics.";
+    content?.description || "Websites with clear pages and plain words, so people can understand you and get in touch.";
+  const items = Array.isArray(content?.bullets) && content.bullets.length ? content.bullets : points;
 
   return (
     <CardShell
@@ -36,24 +20,28 @@ export default function CardStrategy({ content }) {
       className={styles.cardStrategy}
       markers={["active", "active", "active", "active"]}
     >
-      <div className={`${styles.featureUI} ${styles.growthFeatureUI} ${styles.growthWrap}`}>
-        {growthWithLevels.map((g) => (
-          <article
-            key={g.month}
-            className={styles.growthCell}
-            style={{ "--growth-level": `${g.level}%`, "--growth-delay": `${g.delay}s` }}
-            tabIndex={0}
-            aria-label={`${g.month} growth ${g.value}`}
-          >
-            <div className={styles.growthBarTrack} aria-hidden="true">
-              <span className={styles.growthBarFill} />
-            </div>
-            <div className={styles.growthMeta}>
-              <span className={styles.growthMonth}>{g.month}</span>
-              <span className={styles.growthValue}>{g.value}</span>
-            </div>
-          </article>
-        ))}
+      <div className={`${styles.featureUI} ${styles.outcomeList}`}>
+        <div className={styles.outcomeTicker}>
+          <div className={styles.outcomeTrack}>
+            {[...items, ...items].map((item, index) => {
+              const Icon = icons[index % icons.length];
+              return (
+                <div key={`${item}-${index}`} className={styles.outcomeItem} aria-hidden={index >= items.length}>
+                  <div className={styles.outcomeItemInner}>
+                    <div className={styles.outcomeRow}>
+                      <div className={styles.outcomeLogoBox} aria-hidden="true">
+                        <Icon className={styles.outcomeLogoIcon} />
+                      </div>
+                      <div className={styles.outcomeHeading}>
+                        <h4>{item}</h4>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </CardShell>
   );

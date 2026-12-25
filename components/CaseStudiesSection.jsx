@@ -9,7 +9,7 @@ const CASE_STUDIES = [];
 const DEFAULT_SECTION = {
   label: "Work",
   title: "Case Studies",
-  description: "A selection of projects where we automated workflows and delivered measurable results.",
+  description: "Work for clients, and our own products.",
   items: CASE_STUDIES
 };
 
@@ -228,6 +228,19 @@ export default function CaseStudiesSection({ section = DEFAULT_SECTION }) {
                               <h6 className={styles.resultTitle}>{item.resultHeading}</h6>
                             </div>
                             <p className={styles.resultText}>{item.resultText}</p>
+                            {item.linkHref ? (
+                              <a
+                                className={styles.resultLink}
+                                href={item.linkHref}
+                                target="_blank"
+                                rel="noreferrer"
+                                tabIndex={expandedCardId === item.id ? 0 : -1}
+                                onClick={(event) => event.stopPropagation()}
+                                onKeyDown={(event) => event.stopPropagation()}
+                              >
+                                {item.linkLabel}
+                              </a>
+                            ) : null}
                           </div>
                         </div>
                       </div>
@@ -275,6 +288,18 @@ export default function CaseStudiesSection({ section = DEFAULT_SECTION }) {
             </div>
           </fieldset>
         </div>
+
+        {Array.isArray(data.inProgress) && data.inProgress.length ? (
+          <div>
+            <div className={styles.headingMeta}>
+              <p className={styles.headingMetaSlash}>//</p>
+              <p className={styles.headingMetaText}>
+                <span>{data.inProgressLabel}</span>
+              </p>
+            </div>
+            <p className={styles.headingDescription}>{data.inProgress.join(" · ")}</p>
+          </div>
+        ) : null}
       </div>
     </section>
   );

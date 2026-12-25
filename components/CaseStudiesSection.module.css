@@ -377,6 +377,16 @@
   line-height: 1.3;
 }
 
+.resultLink {
+  align-self: flex-start;
+  color: var(--phase4-text);
+  font-family: var(--phase4-font-main);
+  font-size: calc(var(--framer-root-font-size, 1rem) * 0.9);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .card:hover .cardImageScale {
   transform: none;
 }
@@ -386,7 +396,7 @@
 }
 
 .cardExpanded .cardInfoBottom {
-  max-height: 180px;
+  max-height: 220px;
   margin-top: 14px;
   opacity: 1;
   transform: none;
@@ -555,7 +565,7 @@
   }
 
   .cardExpanded .cardInfoBottom {
-    max-height: 220px;
+    max-height: 260px;
   }
 }
 

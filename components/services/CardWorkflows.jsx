@@ -2,21 +2,15 @@ import styles from "../ServicesSection.module.css";
 import CardShell from "./CardShell";
 import { WorkflowIcon } from "./icons";
 import {
-  FaBolt,
-  FaChartLine,
   FaDatabase,
   FaFileLines,
-  FaLink,
   FaRobot
 } from "react-icons/fa6";
 
 const outcomes = [
-  { title: "Data Cleanup & Sync", metric: "22% churn rate decreased", icon: FaDatabase },
-  { title: "Post-Meeting Action Items", metric: "3X recurring revenue", icon: FaFileLines },
-  { title: "Content to Social Captions", metric: "26% conversion increased", icon: FaChartLine },
-  { title: "Lead Routing Bot", metric: "18% response time reduced", icon: FaRobot },
-  { title: "CRM Sync Bridge", metric: "31% ops efficiency increase", icon: FaLink },
-  { title: "Revenue Nudges", metric: "24% conversion increased", icon: FaBolt }
+  { title: "Built with Flutter", icon: FaDatabase },
+  { title: "Two languages", icon: FaFileLines },
+  { title: "Streaks and reminders", icon: FaRobot }
 ];
 
 function ChevronRight() {
@@ -41,12 +35,11 @@ function ChevronRight() {
 export default function CardWorkflows({ content }) {
   const title = content?.title || "Mobile Product Development";
   const description =
-    content?.description || "Production-grade Flutter applications with reliability, localization, and monetization built in.";
+    content?.description || "Flutter apps made for daily use, in more than one language when needed.";
   const dynamicOutcomes =
     Array.isArray(content?.bullets) && content.bullets.length
       ? content.bullets.map((bullet, index) => ({
           title: bullet,
-          metric: "Production-ready execution",
           icon: outcomes[index % outcomes.length].icon
         }))
       : outcomes;
@@ -61,7 +54,7 @@ export default function CardWorkflows({ content }) {
       markers={["active", "active", "active", "muted"]}
     >
       <div className={`${styles.featureUI} ${styles.outcomeList}`}>
-        <div className={styles.outcomeTicker} aria-label="Workflow outcomes">
+        <div className={styles.outcomeTicker} aria-label="What we build into apps">
           <div className={styles.outcomeTrack}>
             {loopedOutcomes.map((item, index) => {
               const Icon = item.icon;
@@ -74,7 +67,6 @@ export default function CardWorkflows({ content }) {
                       </div>
                       <div className={styles.outcomeHeading}>
                         <h4>{item.title}</h4>
-                        <p>{item.metric}</p>
                       </div>
                     </div>
                     <ChevronRight />

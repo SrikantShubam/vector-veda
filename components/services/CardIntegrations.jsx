@@ -34,7 +34,7 @@ const integrationGlyphs = [
 export default function CardIntegrations({ content }) {
   const title = content?.title || "Scientific & Domain-Specific Product Design";
   const description =
-    content?.description || "Interfaces for complex domains that stay powerful while becoming usable and teachable.";
+    content?.description || "Screens for complex subjects that are easier to learn and use.";
 
   return (
     <CardShell

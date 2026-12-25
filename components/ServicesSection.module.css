@@ -1051,3 +1051,10 @@
   }
 }
 
+
+/* Studio Presence has three points instead of four */
+@media (min-width: 810px) {
+  .inner .threeUp {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

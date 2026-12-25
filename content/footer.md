@@ -1,6 +1,6 @@
 ---
 brandName: Vector Veda
-brandTagline: Building custom AI solutions with design discipline and technical depth.
+brandTagline: A small team in Bengaluru building websites, apps and AI tools.
 copyrightText: (c) 2026, Vector Veda.
 navLinks:
   - label: Services
@@ -19,7 +19,7 @@ socialLinks:
     href: "mailto:vector.veda.dev@gmail.com"
     icon: Envelope
   - label: Phone
-    href: "tel:6202130675"
+    href: "tel:+916202130675"
     icon: Phone
   - label: WhatsApp
     href: "https://wa.me/916202130675?text=Hey%20I%20am%20coming%20from%20your%20website"

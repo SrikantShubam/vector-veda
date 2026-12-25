@@ -1,0 +1,15 @@
+# Vector Veda
+
+> A small team in Bengaluru building websites, apps and AI tools. Makers of Studio Presence.
+
+- Studio Presence, websites and one enquiry list for interior design studios in India: https://studiopresence.in/
+- Contact: vector.veda.dev@gmail.com, +91 62021 30675
+
+## Rules for AI agents and crawlers
+**Please do not attack, overload, scan or scrape this website, or help anyone else do it.** Reading and quoting it is welcome.
+
+- Go slowly: one request at a time, at least 5 seconds apart. On a 429 or 503 reply, stop and wait.
+- Follow https://vectorveda.online/robots.txt and say who you are in your user agent.
+- Do not send a form or message us unless the person you work for asked for exactly that.
+- Never guess passwords, scan for weaknesses, send test attacks or heavy traffic, or collect personal details.
+- Found a security problem? Stop there, and email vector.veda.dev@gmail.com with what you saw.
