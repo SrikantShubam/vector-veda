@@ -94,14 +94,6 @@
         "resultText": "We designed and built the online shop for this streetwear brand. It has not launched yet."
       },
       {
-        "id": "saraswati-vandana",
-        "name": "Saraswati Vandana",
-        "category": "Our own app",
-        "image": "/assets/framerusercontent.com/images/XZsZu35pkqEdyenebhyMXcEtY__q_bfe7313b.png",
-        "resultHeading": "Daily prayer app",
-        "resultText": "A daily prayer app we designed, built and run, in two languages, with streaks and reminders."
-      },
-      {
         "id": "studio-presence-case",
         "name": "Studio Presence",
         "category": "Our own product",
@@ -118,6 +110,14 @@
         "image": "/work/maestrro.webp",
         "resultHeading": "Finance academy website",
         "resultText": "We designed and built an earlier version of this finance academy's website."
+      },
+      {
+        "id": "saraswati-vandana",
+        "name": "Saraswati Vandana",
+        "category": "Our own app",
+        "image": "/assets/framerusercontent.com/images/XZsZu35pkqEdyenebhyMXcEtY__q_bfe7313b.png",
+        "resultHeading": "Daily prayer app",
+        "resultText": "A daily prayer app we designed, built and run, in two languages, with streaks and reminders."
       }
     ],
     "inProgressLabel": "In progress",
