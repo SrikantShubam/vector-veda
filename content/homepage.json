@@ -216,5 +216,18 @@
     ],
     "ctaLabel": "Visit Studio Presence",
     "ctaHref": "https://studiopresence.in/"
+  },
+  "reviews": {
+    "label": "Reviews",
+    "title": "What clients said",
+    "description": "",
+    "items": [
+      {
+        "quote": "For Vestige Gold, the work was not just design polish. Vector Veda shaped the product narrative, clarified the premium positioning, and made the offer easier for serious customers to understand.",
+        "name": "Aditya Raj Kothari",
+        "role": "Vestige Gold",
+        "image": "/reviews/avatar-aditya-raj-kothari.svg"
+      }
+    ]
   }
 }

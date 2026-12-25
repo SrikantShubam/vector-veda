@@ -233,3 +233,13 @@
     transform: none;
   }
 }
+
+/* one review sits still instead of scrolling */
+.single {
+  width: 100%;
+  max-width: 640px;
+}
+.single article {
+  width: 100%;
+  max-width: none;
+}

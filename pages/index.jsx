@@ -6,6 +6,7 @@ import FooterSection from "../components/FooterSection";
 import Hero from "../components/Hero";
 import Navbar from "../components/Navbar";
 import ProcessSection from "../components/ProcessSection";
+import ReviewsSection from "../components/ReviewsSection";
 import ServicesSection from "../components/ServicesSection";
 import StudioPresenceSection from "../components/StudioPresenceSection";
 import { getSiteContent } from "../lib/siteContent";
@@ -84,6 +85,7 @@ export default function MirrorRoutePage({ navigation, footer, homepage, siteUrl 
       <ServicesSection section={homepage.services} />
       <CaseStudiesSection section={homepage.caseStudies} />
       <ProcessSection section={homepage.process} />
+      <ReviewsSection section={homepage.reviews} />
       <FaqSection section={homepage.faq} />
       <ContactSection section={homepage.contact} />
       <FooterSection
