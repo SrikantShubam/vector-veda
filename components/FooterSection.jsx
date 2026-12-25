@@ -27,7 +27,7 @@ const ICON_MAP = {
 
 const DEFAULT_SOCIALS = [
   { href: "mailto:vector.veda.dev@gmail.com", label: "Email", icon: "Envelope" },
-  { href: "tel:6202130675", label: "Call", icon: "Phone" },
+  { href: "tel:+916202130675", label: "Call", icon: "Phone" },
   { href: "https://wa.me/916202130675?text=Hey%20I%20am%20coming%20from%20your%20website", label: "WhatsApp", icon: "Whatsapp" }
 ];
 
@@ -47,7 +47,7 @@ const HONEYPOT_FIELDS = [
 
 export default function FooterSection({
   brandName = "Vector Veda",
-  brandTagline = "Building intelligent, scalable AI solutions from first principles.",
+  brandTagline = "A small team in Bengaluru building websites, apps and AI tools.",
   copyrightText = "(c) 2026, Vector Veda.",
   navLinks = DEFAULT_NAV_LINKS,
   resourceLinks = DEFAULT_RESOURCE_LINKS,

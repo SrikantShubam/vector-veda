@@ -3,10 +3,10 @@ import HeroCards from "./HeroCards";
 import styles from "./Hero.module.css";
 
 const DEFAULT_HERO = {
-  statusText: "Available for Work",
-  titleLine1: "Beautiful Products.",
-  titleLine2: "Engineered Intelligence.",
-  subtitle: "We design exceptional user experiences and build custom AI systems that solve real problems.",
+  statusText: "Taking new projects",
+  titleLine1: "We build websites,",
+  titleLine2: "apps and AI tools.",
+  subtitle: "A small team in Bengaluru. We also run Studio Presence, websites for interior design studios.",
   primaryCtaLabel: "View Our Work",
   primaryCtaHref: "#case-studies",
   secondaryCtaLabel: "Get in touch",

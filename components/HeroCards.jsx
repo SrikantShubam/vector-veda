@@ -1,13 +1,13 @@
 import styles from "./HeroCards.module.css";
 
 const HERO_ROW_ONE = [
-  { title: "AI-Powered Document Analysis", metric: "95% Extraction Accuracy" },
-  { title: "Protein Variant Intelligence", metric: "75% Expert Alignment" }
+  { title: "FENOR", metric: "Website in Arabic and English" },
+  { title: "Saraswati Vandana", metric: "Our own prayer app" }
 ];
 
 const HERO_ROW_TWO = [
-  { title: "Mobile App with Voice Interface", metric: "40K+ Daily Active Users" },
-  { title: "Corporate Website Redesign", metric: "3.2X Lead Generation" }
+  { title: "Studio Presence", metric: "Our own product" },
+  { title: "Maestro FinPlan Academy", metric: "Finance academy website" }
 ];
 
 function HeroCard({ title, metric }) {

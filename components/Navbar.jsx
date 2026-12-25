@@ -10,12 +10,11 @@ const DEFAULT_NAV = {
   ctaLabel: "Get in touch",
   ctaHref: "#contact",
   items: [
+    { label: "Studio Presence", href: "#studio-presence" },
     { label: "Services", href: "#services" },
     { label: "Case Studies", href: "#case-studies" },
     { label: "How It Works", href: "#process" },
-    { label: "Expertise", href: "#metrix" },
     { label: "FAQ", href: "#faqs" },
-    { label: "Reviews", href: "#reviews" },
     { label: "Get in touch", href: "#contact" }
   ]
 };
