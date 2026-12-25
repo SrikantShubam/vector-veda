@@ -108,10 +108,14 @@ export default function ReviewsSection({ section = DEFAULT_SECTION }) {
           </div>
         </div>
 
-        {reviews.length === 1 ? (
-          <div className={styles.single}>
-            <ReviewCard item={reviews[0]} />
-          </div>
+        {reviews.length <= 3 ? (
+          <ul className={styles.still}>
+            {reviews.map((item) => (
+              <li key={item.name}>
+                <ReviewCard item={item} />
+              </li>
+            ))}
+          </ul>
         ) : (
           <>
         <div className={`${styles.cardsWrap} ${styles.desktopCarousel}`}>
