@@ -86,6 +86,14 @@
         "linkHref": "https://www.fenor.org/"
       },
       {
+        "id": "orbit-society",
+        "name": "Orbit Society",
+        "category": "Streetwear shop on Shopify",
+        "image": "/work/orbit-society.webp",
+        "resultHeading": "Online shop",
+        "resultText": "We designed and built the online shop for this streetwear brand. It has not launched yet."
+      },
+      {
         "id": "saraswati-vandana",
         "name": "Saraswati Vandana",
         "category": "Our own app",
@@ -114,7 +122,6 @@
     ],
     "inProgressLabel": "In progress",
     "inProgress": [
-      "Orbit Society, online shop on Shopify",
       "Virasa",
       "MMDAI, company website"
     ]
