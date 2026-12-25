@@ -7,7 +7,7 @@ const HERO_ROW_ONE = [
 
 const HERO_ROW_TWO = [
   { title: "Studio Presence", metric: "Our own product" },
-  { title: "Maestro FinPlan Academy", metric: "Finance academy website" }
+  { title: "Maestrro Finplan Academy", metric: "Finance academy website" }
 ];
 
 function HeroCard({ title, metric }) {

@@ -22,7 +22,7 @@
         "metric": "Our own product"
       },
       {
-        "title": "Maestro FinPlan Academy",
+        "title": "Maestrro Finplan Academy",
         "metric": "Finance academy website"
       }
     ]
@@ -105,9 +105,9 @@
       },
       {
         "id": "maestro-finplan",
-        "name": "Maestro FinPlan Academy",
+        "name": "Maestrro Finplan Academy",
         "category": "Earlier client work",
-        "image": "/assets/framerusercontent.com/images/yWX77fYaIr30iQO82qMbPCXrSA__q_bfe7313b.jpg",
+        "image": "/work/maestrro.webp",
         "resultHeading": "Finance academy website",
         "resultText": "We designed and built an earlier version of this finance academy's website."
       }
@@ -236,8 +236,8 @@
       },
       {
         "quote": "Vector Veda helped us turn a complex fintech product into a clearer website experience. The messaging, page structure, and conversion flow finally explained what Maestro Fintech does without making users work for it.",
-        "name": "Bhupesh Chaudhary",
-        "role": "Maestro",
+        "name": "Bhupesh P Chaudhri",
+        "role": "Maestrro Finplan Academy",
         "image": "/reviews/avatar-bhupesh-chaudhary.svg"
       }
     ]
